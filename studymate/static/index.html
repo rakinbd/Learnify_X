@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>StudyMate AI — Study Smarter, Not Harder.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+Bengali:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css">
+<link rel="stylesheet" href="style.css?v=mindmap-1">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("sm_theme")||"dark"}catch(e){}</script>
+<script src="https://cdn.jsdelivr.net/npm/marked@12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/dompurify@3/dist/purify.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js"></script>
+</head><body>
+<div id="shell">
+  <aside id="side" hidden></aside>
+  <div id="main">
+    <header id="top" hidden>
+      <button class="ghost icon" id="burger" aria-label="Menu">☰</button>
+      <div class="searchbar"><span class="si">🔍</span><input id="gsearch" type="search" placeholder="Search notes, questions, topics... (Ctrl + K)" aria-label="Global search"></div>
+      <span id="crumb" class="crumb"></span>
+      <span class="grow"></span>
+      <button class="ghost icon notif-btn" id="notif" title="Due flashcards & tasks">🔔<i id="notifDot" hidden></i></button>
+      <button class="ghost icon" id="theme" title="Toggle Dark / Light">◐</button>
+      <div id="ubadge" class="ubadge"></div>
+    </header>
+    <main id="app"></main>
+  </div>
+</div>
+<div id="toast" role="status"></div>
+<div id="modal" hidden><div class="modalbox"><button class="ghost close" aria-label="Close" onclick="closeModal()">✕</button><div id="modalBody"></div></div></div>
+<script src="app.js?v=mindmap-3"></script>
+</body></html>

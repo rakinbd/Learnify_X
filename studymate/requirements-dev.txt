@@ -1,0 +1,3 @@
+-r requirements.txt
+pytest
+pytesseract   # optional: local English OCR (needs the tesseract binary)
